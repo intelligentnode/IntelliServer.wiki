@@ -11,3 +11,7 @@ Here are the steps to do that:
 5. Upon successful upload, you should now see the IntelliServer API collection in your workspace on Postman.  Run the IntelliServer to start interacting with the APIs.
 
 Upon successful import, the collection should look like the one below with an example to call IntelliServer APIs from your apps. The IntelliServer provides a unified input to all models under the functions folder, so you can switch between models like GPT4 or Llama without changing the code. 
+
+<img src="https://github.com/intelligentnode/IntelliServer/blob/main/images/api/collection.png" />
+
+

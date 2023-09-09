@@ -12,6 +12,6 @@ Here are the steps to do that:
 
 Upon successful import, the collection should look like the one below with an example to call IntelliServer APIs from your apps. The IntelliServer provides a unified input to all models under the functions folder, so you can switch between models like GPT4 or Llama without changing the code. 
 
-<img src="https://github.com/intelligentnode/IntelliServer/blob/main/images/api/collection.png" />
+<img src="https://github.com/intelligentnode/IntelliServer/blob/main/images/api/collection.png" height="450em"/>
 
 

@@ -45,7 +45,7 @@ curl --location 'http://localhost/semanticsearch/search' \
 You can also use openai for the semantic search by replacing:
 - provider: `openai`
 
-## Evaluation
+## LLM Evaluation
 You can run evaluations across multiple models and select the suitable model for your use case based on quantitive methods.
 Below is an example to compare llama 13b-chat, openai gpt-3.5, and cohere command models.
 

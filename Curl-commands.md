@@ -28,7 +28,7 @@ You can also use llama v2 from Replicate with the same input format by replacing
 
 ## Semantic Search
 Advanced search capabilities are provided by openai or cohere providers using embedding vector and cosine similarity, with a unified input format from the intelliserver layer.
-```
+```bash
 curl --location 'http://localhost/semanticsearch/search' \
 --header 'X-API-KEY: <microservice-key>' \
 --header 'Content-Type: application/json' \
@@ -49,7 +49,7 @@ You can also use openai for the semantic search by replacing:
 You can run evaluations across multiple models and select the suitable model for your use case based on quantitive methods.
 Below is an example to compare llama 13b-chat, openai gpt-3.5, and cohere command models.
 
-```
+```bash
 curl --location 'http://localhost/evaluate/llm' \
 --header 'X-API-KEY: <microservice-key>' \
 --header 'Content-Type: application/json' \

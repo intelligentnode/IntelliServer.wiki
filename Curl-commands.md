@@ -21,9 +21,32 @@ curl --location 'http://localhost/chatbot/chat' \
     }
 }'
 ```
+
 You can also use llama v2 from Replicate with the same input format by replacing:
 - provider: `replicate`
 - model: `13b-chat` or `70b-chat`
+
+## Offline Chatbot
+You can also use a self-hosted vLLM.
+
+```bash
+curl -X POST http://localhost:80/chatbot/chat \
+  -H "Content-Type: application/json" \
+  -H "X-API-KEY: root" \
+  -d '{
+    "provider": "mistral",
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "input": {
+      "system": "You are a helpful assistant.",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain quantum computing briefly."
+        }
+      ]
+    }
+  }'
+```
 
 
 ## Semantic Search
